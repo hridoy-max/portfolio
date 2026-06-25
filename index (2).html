@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gias Uddin | Web Developer</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Added: small style block just for the new side-scrolling project thumbnails -->
+<style>
+  .project-thumb.side-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    border-radius: 12px;
+  }
+  .project-thumb.side-scroll .scroll-track {
+    display: flex;
+    gap: 8px;
+  }
+  .project-thumb.side-scroll .scroll-track img {
+    flex: 0 0 auto;
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    scroll-snap-align: start;
+  }
+  .project-thumb.side-scroll::-webkit-scrollbar {
+    height: 6px;
+  }
+  .project-thumb.side-scroll::-webkit-scrollbar-thumb {
+    background: rgba(0,0,0,0.25);
+    border-radius: 10px;
+  }
+
+  @media (max-width: 575px){
+    .project-thumb.side-scroll .scroll-track img{
+      width: 220px;
+      height: 140px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top main-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <span class="logo-g">G</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <ul class="navbar-nav align-items-lg-center gap-lg-4">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item">
+          <a class="btn btn-resume" href="#">Resume <i class="bi bi-download"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header id="home" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-12 col-lg-6 order-2 order-lg-1">
+        <p class="hi-text">HI !</p>
+        <h1 class="name-text">I'M KHAIRUL ISLAM</h1>
+        <p class="role-text">Software Engineer || Web Developer || Programmer</p>
+        <p class="intro-text">
+          I am an enthusiasti Pyhton developer with knowing some framework for the
+          frontend and the backend. I aslo know DSA and solved 160+ problems in leetcode
+        </p>
+        <div class="d-flex align-items-center flex-wrap gap-3 social-row">
+          <a href="https://github.com/hridoy-max" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/khairul-islam-hridoy-6648a3318/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="#" class="btn btn-resume" download>Resume <i class="bi bi-download"></i></a>
+        </div>
+      </div>
+      <div class="col-12 col-lg-6 order-1 order-lg-2 text-center text-lg-end">
+        <div class="hero-photo-wrap">
+          <img src="images/WhatsApp Image 2025-12-29 at 07.17.41.jpeg" alt="Gias Uddin" class="hero-photo">
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ PORTFOLIO ============ -->
+<section id="portfolio" class="portfolio-section">
+  <div class="container">
+    <h2 class="section-title text-center">Portfolio</h2>
+    <!-- Project 3: Pharmacy Management System (NEW) -->
+    <div class="row project-card align-items-center gy-4">
+      <div class="col-12 col-lg-5">
+        <div class="project-thumb side-scroll">
+          <div class="scroll-track">
+            <img src="images/padrinan-pill-4897529_1920.jpg" alt="Pharmacy Management System - dashboard">
+            <img src="images/stevepb-pill-3069032_1920.jpg" alt="Pharmacy Management System - inventory page">
+            <img src="images/val-gb-medicine-1582472_1920.jpg" alt="Pharmacy Management System - billing page">
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-lg-7">
+        <h3 class="project-title">Pharmacy Management System <i class="bi bi-box-seam"></i> <i class="bi bi-link-45deg"></i></h3>
+        <p class="project-desc">
+          A full-featured Pharmacy Management System that helps a pharmacy keep track of medicine
+          stock, sales, and customers from a single dashboard. Admin can manage the entire
+          inventory and generate invoices in real time.
+        </p>
+        <ul class="project-list">
+          <li>Admin can add, update, and delete medicines from the inventory</li>
+          <li>Tracks stock quantity and alerts on low stock or near expiry dates</li>
+          <li>Generates sales invoices and keeps a history of transactions</li>
+          <li>Search and filter medicines by name, category, or supplier</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">MongoDB</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 4: Parcel Tracking System (NEW) -->
+    <div class="row project-card align-items-center gy-4">
+      <div class="col-12 col-lg-5">
+        <div class="project-thumb side-scroll">
+          <div class="scroll-track">
+            <img src="images/tanrica-cartoon-9511069_1920.png" alt="Parcel Tracking System - dashboard">
+            <img src="images/vocablitz-ai-generated-8793863_1920.jpg" alt="Parcel Tracking System - tracking page">
+            <img src="images/mohamed_hassan-courier-2957629_1920.jpg" alt="Parcel Tracking System - admin panel">
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-lg-7">
+        <h3 class="project-title">Parcel Tracking System <i class="bi bi-box-seam"></i> <i class="bi bi-link-45deg"></i></h3>
+        <p class="project-desc">
+          A Parcel Tracking System that lets customers track their parcel status in real time
+          and lets admins manage couriers, parcels, and delivery routes from one dashboard.
+        </p>
+        <ul class="project-list">
+          <li>Customers can track parcel status live using a unique tracking ID</li>
+          <li>Admin dashboard to manage couriers, parcels, and delivery routes</li>
+          <li>Automatic status updates: Picked Up, In Transit, Out for Delivery, Delivered</li>
+          <li>Email/SMS notification sent to customer on every status change</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Firebase</span>
+          <span class="tag">Express.js</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS + EDUCATION ============ -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-12 col-lg-6">
+        <div class="skill-group">
+          <h4>Expertise:</h4>
+          <div class="tag-row">
+            <span class="tag">React.js</span>
+            <span class="tag">Javascript</span>
+            <span class="tag">node.js</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Express.js</span>
+            <span class="tag">HTML</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Comfortable:</h4>
+          <div class="tag-row">
+            <span class="tag">SQL</span>
+            <span class="tag">Redux</span>
+            <span class="tag">Socket.io</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Docker</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Next.js</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Familiar:</h4>
+          <div class="tag-row">
+            <span class="tag">C++</span>
+            <span class="tag">python</span>
+            <span class="tag">Spring Boot</span>
+            <span class="tag">Networking</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4>Tools:</h4>
+          <div class="tag-row">
+            <span class="tag">VS CODE</span>
+            <span class="tag">JIRA</span>
+            <span class="tag">Trello</span>
+            <span class="tag">Git</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-6" id="about">
+        <div class="education-block">
+          <h3 class="education-title">My Education</h3>
+          <p class="education-degree">B.Sc in CSE,<br>Northern Univercity of Bangladesh ( Dhaka, Bangladesh )</p>
+          <p class="education-year">2023-2027</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <h2 class="section-title text-center">Contact with Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-6">
+        <form class="contact-form">
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="please type your name" required>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="please type your Email" required>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Type here message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-send">Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="copyright">Copyright &copy; 2021 | gias uddin</p>
+    <p class="location">kunming, yunnan, china</p>
+    <div class="d-flex justify-content-center gap-3 social-row">
+      <a href="https://github.com/hridoy-max" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/khairul-islam-hridoy-6648a3318/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="#" class="social-icon" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
